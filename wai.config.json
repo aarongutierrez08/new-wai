@@ -1,0 +1,14 @@
+{
+  "projectName": "cacota7",
+  "description": "caco",
+  "providers": {
+    "git": "github",
+    "pm": "github-projects"
+  },
+  "agents": {
+    "refiner": {
+      "provider": "gemini",
+      "model": "gemini-2.5-flash-lite"
+    }
+  }
+}

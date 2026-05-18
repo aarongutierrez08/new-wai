@@ -1,0 +1,18 @@
+{
+  "name": "@new-wai/core",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./providers/git/factory.js": "./src/providers/git/factory.ts",
+    "./agents/issue-refiner/repo-setup.js": "./src/agents/issue-refiner/repo-setup.ts",
+    "./runs/index.js": "./src/runs/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.3"
+  }
+}
